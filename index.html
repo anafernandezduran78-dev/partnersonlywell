@@ -11,6 +11,7 @@
 <link rel="alternate" hreflang="ca" href="https://cbgrupbarna.com/partnersonlywell/">
 <link rel="alternate" hreflang="es" href="https://cbgrupbarna.com/partnersonlywell/?lang=es">
 <link rel="alternate" hreflang="en" href="https://cbgrupbarna.com/partnersonlywell/?lang=en">
+<link rel="alternate" hreflang="zh-Hans" href="https://cbgrupbarna.com/partnersonlywell/?lang=zh">
 <link rel="alternate" hreflang="x-default" href="https://cbgrupbarna.com/partnersonlywell/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Onlywell × CB Grup Barna · Cinta esportiva de fabricant">
@@ -32,7 +33,7 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--bg);line-height:1.6;font-size:16.5px;overflow-x:hidden}
+body{margin:0;font-family:Montserrat,system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--text);background:var(--bg);line-height:1.6;font-size:16.5px;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--brand-d)}
 .wrap{max-width:1140px;margin:0 auto;padding:0 16px}
@@ -54,7 +55,7 @@ header.top{position:sticky;top:0;z-index:20;background:var(--ink);border-bottom:
 .nav .logo img{height:40px;width:auto}
 .nav-right{display:flex;align-items:center;gap:8px}
 .lang{display:flex;border:1px solid rgba(255,255,255,.25);border-radius:var(--pill);padding:3px}
-.lang button{border:0;background:none;color:#c9d3e0;font:600 .8rem Montserrat,sans-serif;padding:7px 10px;border-radius:var(--pill);cursor:pointer}
+.lang button{white-space:nowrap;border:0;background:none;color:#c9d3e0;font:600 .8rem Montserrat,sans-serif;padding:7px 10px;border-radius:var(--pill);cursor:pointer}
 .lang button[aria-pressed="true"]{background:#fff;color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:var(--pill);padding:14px 26px;font:700 .98rem Montserrat,sans-serif;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s,transform .2s;text-align:center}
 .btn:active{transform:scale(.98)}
@@ -71,6 +72,8 @@ header.top{position:sticky;top:0;z-index:20;background:var(--ink);border-bottom:
 .hero::before{content:"";position:absolute;left:50%;bottom:-260px;width:720px;height:720px;transform:translateX(-50%);border-radius:50%;border:46px solid rgba(232,120,26,.10);pointer-events:none}
 .hero-grid{display:grid;gap:30px;align-items:end;position:relative;z-index:1}
 @media (min-width:920px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.hero-logo{height:96px;width:auto;margin:0 0 22px}
+@media (max-width:560px){.hero-logo{height:76px}}
 .hero h1{color:#fff}
 .hero h1 em{font-style:normal;color:var(--green)}
 .tag{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.25);border-radius:var(--pill);padding:7px 14px;font-size:.8rem;color:#d6e2f0;margin-bottom:18px;font-weight:500}
@@ -212,6 +215,7 @@ footer a{color:#fff}
         <button type="button" data-lang="ca" aria-pressed="true" data-kpi="idioma_ca">CA</button>
         <button type="button" data-lang="es" aria-pressed="false" data-kpi="idioma_es">ES</button>
         <button type="button" data-lang="en" aria-pressed="false" data-kpi="idioma_en">EN</button>
+        <button type="button" data-lang="zh" aria-pressed="false" data-kpi="idioma_zh" lang="zh-Hans">中文</button>
       </div>
       <a class="btn btn-primary btn-sm nav-cta" href="#contacte" data-i="ctaShort">Contacta</a>
     </div>
@@ -222,6 +226,7 @@ footer a{color:#fff}
   <section class="hero" aria-labelledby="h1">
     <div class="wrap hero-grid">
       <div style="padding-bottom:40px">
+        <img class="hero-logo" src="assets/onlywell-logo.webp" width="167" height="96" alt="Onlywell Sports Medicine">
         <span class="tag"><i></i><span data-i="tag">Fabricant de cinta esportiva · Shenzhen (Xina)</span></span>
         <h1 id="h1" data-i-html="h1">La cinta esportiva que fa el fabricant, <em>a la pista del Barna</em></h1>
         <p class="lead" data-i="lead">Onlywell fabrica cinta i embenat esportiu per a equips de tot el món. Ara col·labora amb el CB Grup Barna i ha donat cinta per als equips del club.</p>
@@ -667,6 +672,84 @@ en:{
   fPartners:"All Barna partners",
   legal:"Data controller: Club Bàsquet Grup Barna (CIF G58432584), Barcelona. Purpose: to answer your enquiry and put you in touch with Onlywell and, if you agree, send you news from club partners. With your consent, your contact details and enquiry are shared with Onlywell Sports Medicine, a company based in China (outside the European Economic Area), only to answer it. Rights of access, rectification, erasure and objection: voluntaris@cbgrupbarna.info.",
   credit:"Landing page by the Agència Barna Influencer · Draft for approval. Onlywell is a trademark of its owner. Logo and image: onlywellsportsmed.com. Company figures as stated on its website, not verified by the club."
+},
+zh:{
+  title:"Onlywell 运动胶带 · CB Grup Barna 合作伙伴",
+  meta:"Onlywell Sports Medicine 在深圳生产肌效贴、自粘绷带和运动白贴，并向巴塞罗那 CB Grup Barna 篮球俱乐部捐赠了运动胶带。",
+  strip:"俱乐部官方合作伙伴", ctaShort:"联系", sticky:"索取资料", cta:"索取资料或样品", cta2:"查看产品系列",
+  tag:"运动胶带制造商 · 中国深圳",
+  h1:'来自制造商的运动胶带，<em>走上 Barna 的球场</em>',
+  lead:"Onlywell 为全球运动队生产运动胶带和绷带。现在它与巴塞罗那 CB Grup Barna 篮球俱乐部合作，并为俱乐部各支球队捐赠了胶带。",
+  heroAlt:"Onlywell Sports Medicine 与 CB Grup Barna 合作海报",
+  donT:"卷胶带已捐赠给俱乐部", donS:"下一批：数量待定",
+  f1:"出口国家和地区", f2:"条生产线", f3:"名员工", f4:"9001 · 13485 · 14001",
+  factsSrc:"数据来自企业官网 onlywellsportsmed.com 的自述（查阅日期：2026年12月2日）。",
+  k1:"快速回答", q1:"Onlywell 与 CB Grup Barna 是什么合作关系？",
+  a1:"Onlywell Sports Medicine 是总部位于中国深圳的运动胶带制造商，自2026年11月起成为 CB Grup Barna 的合作伙伴。它向俱乐部球队捐赠了运动胶带，并于2026年11月23日在官网宣布了这项合作。",
+  newsLink:"阅读 Onlywell 的新闻 →",
+  k2:"制造商产品目录", rangeH:"Onlywell 生产哪些类型的胶带？",
+  rangeP:"以下是 Onlywell 官网列出的产品系列。点击每张卡片可查看官方页面，了解材料、规格和贴牌选项。",
+  see:"在 onlywellsportsmed.com 查看 →",
+  range:[["/kinesiology-tape.html","肌效贴（肌内效贴）","弹性自粘胶带。Onlywell 提供棉、人造丝和尼龙材质，以及预切、防水和印花款。"],
+         ["/cohesive-bandage.html","自粘绷带","只粘自身、不粘皮肤的绷带。有无纺布、棉质、防水和大卷装。"],
+         ["/rigid-sports-tape.html","运动白贴（非弹性胶带）","不可拉伸的胶带，由教练组或理疗师用于固定包扎。"],
+         ["/zinc-oxide-tape.html","氧化锌胶带","采用氧化锌胶的非弹性胶带，是球队医药箱的常备用品。"],
+         ["/foam-underwrap-tape-p.html","泡棉底层贴","贴在胶带下面、保护皮肤的薄泡棉。"],
+         ["/waterproof-kinesiology-tape.html","防水肌效贴","适用于潮湿环境和水上运动的肌效贴款式。"]],
+  disc:"运动胶带不能替代医疗或理疗专业人员的评估。如有伤病或不确定如何使用，请先咨询专业人士。",
+  k3:"联系之前", whyH:"关于 Onlywell 的七个常见问题",
+  why:[["01","源头制造商","谁生产这些胶带？根据官网，Onlywell 在其深圳工厂自行生产。",OW+"/","了解公司"],
+       ["02","产品齐全","肌效贴、自粘绷带、运动白贴、氧化锌胶带、泡棉底层贴和弹性粘性绷带（EAB）。","#gamma","查看产品系列"],
+       ["03","企业声明的认证","Onlywell 声明拥有 ISO 9001、ISO 13485、ISO 14001 及 CE 合规。证书文件见其官网。",OW+"/iso-ce-certificate.html","查看证书"],
+       ["04","面向篮球","官网设有篮球应用专页和运动队解决方案页面。",OW+"/basketball.html","Onlywell 与篮球"],
+       ["05","贴牌定制","可按您的品牌和设计生产。不公开价格，按报价合作。",OW+"/oem-private-label-brands.html","了解 OEM 流程"],
+       ["06","样品","官网为企业客户提供免费样品，具体条件由 Onlywell 确认。","#contacte","索取样品"],
+       ["07","支持 Barna","已向 CB Grup Barna 各队捐赠胶带，并在官网发布合作新闻。",OW+"/cb-grup-barna-onlywell-strategic-partnership-n.html","阅读新闻"]],
+  k4:"服务对象", whoH:"Onlywell 面向球队和企业，不面向个人",
+  whoP:"官网没有面向消费者的商店：为球队、经销商、诊所和品牌提供报价服务。",
+  who:[["⛹","俱乐部和球队","整个赛季医药箱和教练组所需的胶带。",OW+"/sports-teams.html"],
+       ["⇄","经销商和门店","肌效贴、自粘绷带和运动胶带批发。",OW+"/kinesiology-tape-wholesale.html"],
+       ["✚","理疗与医疗","面向诊所和医疗供应商的产品。",OW+"/contact-us.html"],
+       ["®","品牌","贴牌生产（OEM/ODM）及产品开发。",OW+"/oem-odm-services.html"]],
+  whoGo:"了解更多 →",
+  k5:"Onlywell 与 Barna", clubH:"从深圳到巴塞罗那 Sant Martí",
+  clubP:"CB Grup Barna 自1965年起在巴塞罗那 Sant Martí 区培养青少年篮球运动员。Onlywell 通过为球队捐赠运动胶带支持俱乐部；俱乐部则向其社区以及正在寻找供应商的其他俱乐部、门店和理疗师介绍这个品牌。",
+  k6:"报价、样品与贴牌", formH:"需要为您的俱乐部或品牌采购胶带吗？",
+  formP:"告诉我们您的需求，俱乐部将为您直接对接 Onlywell 销售团队。无任何义务。",
+  fPerfil:"您的身份 *", opt0:"请选择", p1:"体育俱乐部或球队", p2:"经销商或门店", p3:"需要贴牌的品牌", p4:"理疗或医疗机构", p5:"CB Grup Barna 会员或家庭", p6:"其他",
+  fNom:"名 *", fCog:"姓 *", fMail:"电子邮箱 *", fTel:"电话", fEmp:"俱乐部或公司", fPais:"国家/地区",
+  fProd:"感兴趣的产品", r1:"肌效贴", r2:"自粘绷带", r3:"运动白贴或氧化锌胶带", r4:"泡棉底层贴", r5:"贴牌（OEM）", r6:"多种",
+  fVol:"大致数量", v1:"仅样品", v2:"一个俱乐部或球队（一个赛季）", v3:"商业订单或分销", v4:"暂不确定",
+  fMsg:"留言（选填）",
+  fRgpd:'我已阅读并接受<a href="#legal">隐私政策</a>。我同意俱乐部将我的联系方式和咨询内容提供给 Onlywell Sports Medicine（中国，欧盟以外），以便其向我发送资料或报价。*',
+  fOff:"我希望收到 CB Grup Barna 合作伙伴的最新消息", fSend:"提交咨询",
+  eReq:"必填项", eTel:"请输入有效的电话号码", eMail:"请输入有效的电子邮箱", eSel:"请选择", eRgpd:"请接受隐私政策",
+  demo:"演示模式：表单暂不发送数据。", sendErr:"暂时无法提交，请重试或通过 WhatsApp 联系我们。",
+  ok:"谢谢！我们已收到您的咨询，并会转交给 Onlywell，对方将通过电子邮件回复您。",
+  alt:"想直接写信？",
+  revH:"您用过 Onlywell 胶带吗？",
+  revP:"如果您在 Barna 的训练或比赛中用过，请在 Instagram 上分享使用感受，并标记 @onlywellsportsmed 和 @cbgrupbarna。无论好评还是建议，都能帮助其他俱乐部做出选择。",
+  revBtn:"在 Instagram 上分享",
+  k9:"联系方式", socialH:"如何联系 Onlywell？", mailT:"销售邮箱", waT:"俱乐部 WhatsApp", waS:"我们为您引荐 Onlywell", igOS:"Onlywell 的 Instagram", igBS:"CB Grup Barna 的 Instagram",
+  waMsg:"您好！我从 CB Grup Barna 的 Onlywell 页面过来，想联系 Onlywell。",
+  k8:"常见问题", faqH:"关于 Onlywell 与 Barna 的一切",
+  faq:[["Onlywell 向俱乐部捐赠了什么？","为 CB Grup Barna 捐赠的运动胶带：{d} 卷。下一批的数量待定。"],
+       ["Onlywell Sports Medicine 是谁？","根据其官网，是一家总部位于中国深圳的运动胶带和绷带制造商，为品牌、经销商和球队提供自主生产和贴牌服务。"],
+       ["Onlywell 的工厂在哪里？","在中国深圳。官网显示公司位于深圳健康产业园（Shenzhen Healthcare Industrial Park）。"],
+       ["Onlywell 与 CB Grup Barna 是什么合作关系？","Onlywell 是俱乐部的合作伙伴：为球队捐赠了运动胶带，并于2026年11月23日在官网发布新闻《CB GRUP BARNA & Onlywell Sports Medicine Partnership》。"],
+       ["个人可以向 Onlywell 购买吗？","其官网面向品牌、经销商和球队，按报价合作，没有面向个人的商店。"],
+       ["可以向 Onlywell 索取样品吗？","官网为企业客户提供免费样品，具体条件由 Onlywell 确认：可通过本页表单或 sales@onlywellsportsmed.com 申请。"],
+       ["什么是肌效贴？","一种用于运动和理疗的弹性自粘胶带。Onlywell 生产棉、人造丝和尼龙材质，以及预切、防水和印花款。如何及何时使用，请咨询专业人士。"],
+       ["肌效贴和运动白贴有什么区别？","肌效贴有弹性；运动白贴（以及氧化锌胶带）不可拉伸，用于固定包扎。具体适用哪种，由医疗或理疗专业人员决定。"],
+       ["什么是自粘绷带？","只粘自身、不粘皮肤和毛发的绷带。Onlywell 生产无纺布、棉质、防水和大卷装款式。"],
+       ["什么是运动胶带贴牌？","由制造商按另一家公司的品牌、颜色和包装生产胶带。Onlywell 以 OEM/ODM 服务形式提供，按报价合作。"],
+       ["Onlywell 有 ISO 13485 认证吗？","Onlywell 在官网声明拥有 ISO 9001、ISO 13485 和 ISO 14001，产品符合欧盟 CE 要求并在美国 FDA 注册。文件见其“Certificate”和“EU MDR & CE Compliance”栏目。俱乐部未进行核实。"],
+       ["篮球队用什么来支撑脚踝和手指？","通常使用运动白贴、肌效贴和自粘绷带，由教练组或理疗师操作。胶带不能替代专业人员的评估。"],
+       ["使用胶带前什么时候应咨询理疗师？","只要有伤病、疼痛或对使用方法有疑问，都应先咨询。本页面不提供医疗建议。"],
+       ["如何联系 Onlywell？","发送邮件至 sales@onlywellsportsmed.com、使用其官网表单，或使用本页表单，由俱乐部为您对接。"]],
+  fPartners:"Barna 所有合作伙伴",
+  legal:"数据控制者：Club Bàsquet Grup Barna（CIF G58432584），巴塞罗那。目的：处理您的咨询并为您对接 Onlywell；如您同意，向您发送俱乐部合作伙伴的消息。经您同意，您的联系方式和咨询内容将提供给总部位于中国（欧洲经济区以外）的 Onlywell Sports Medicine，仅用于回复您的咨询。访问、更正、删除和反对权：voluntaris@cbgrupbarna.info。",
+  credit:"本页面由 Agència Barna Influencer 制作 · 待审批草稿。Onlywell 是其所有者的商标。标志和图片来源：onlywellsportsmed.com。企业数据来自其官网，未经俱乐部核实。"
 }};
 
 const D=window.DONACIO.rotlles;
@@ -679,7 +762,7 @@ const $=id=>document.getElementById(id);
 
 function render(l){
   LANG=l; const t=T[l];
-  document.documentElement.lang=l; document.title=t.title;
+  document.documentElement.lang=l==='zh'?'zh-Hans':l; document.title=t.title;
   document.querySelector('meta[name=description]').content=t.meta;
   document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i; if(typeof t[k]==='string') el.textContent=fill(t[k]);});
   document.querySelectorAll('[data-i-html]').forEach(el=>{const k=el.dataset.iHtml; if(t[k]!=null) el.innerHTML=fill(t[k]);});
@@ -702,10 +785,10 @@ function jsonld(t){
     "address":{"@type":"PostalAddress","addressLocality":"Shenzhen","addressCountry":"CN"},
     "sameAs":["https://www.instagram.com/onlywellsportsmed","https://www.linkedin.com/company/onlywellsportsmed","https://www.facebook.com/onlywellsportsmedicine"]};
   const data={"@context":"https://schema.org","@graph":[
-    {"@type":"WebPage","@id":url+"#page","url":url,"name":t.title,"description":t.meta,"inLanguage":LANG,
+    {"@type":"WebPage","@id":url+"#page","url":url,"name":t.title,"description":t.meta,"inLanguage":LANG==="zh"?"zh-Hans":LANG,
      "about":{"@id":OW+"/#org"},"publisher":{"@type":"SportsClub","name":"CB Grup Barna","url":"https://cbgrupbarna.com/"}},
     org,
-    {"@type":"FAQPage","inLanguage":LANG,"mainEntity":t.faq.map(f=>({"@type":"Question","name":fill(f[0]),"acceptedAnswer":{"@type":"Answer","text":fill(f[1])}}))},
+    {"@type":"FAQPage","inLanguage":LANG==="zh"?"zh-Hans":LANG,"mainEntity":t.faq.map(f=>({"@type":"Question","name":fill(f[0]),"acceptedAnswer":{"@type":"Answer","text":fill(f[1])}}))},
     {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CB Grup Barna","item":"https://cbgrupbarna.com/"},{"@type":"ListItem","position":2,"name":"Partners","item":"https://cbgrupbarna.com/patrocinadors/"},{"@type":"ListItem","position":3,"name":"Onlywell","item":url}]}
   ]};
   let s=$('ld'); if(!s){s=document.createElement('script');s.type='application/ld+json';s.id='ld';document.head.appendChild(s);}
